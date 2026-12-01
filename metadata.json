@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "org.enx.alpinestationclock",
+        "Name": "Alpine Station Clock",
+        "Description": "Analog station clock with a smooth second hand and minute-boundary pause.",
+        "Icon": "preferences-system-time",
+        "Version": "1.0.0",
+        "Category": "Date and Time",
+        "License": "GPL-3.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
