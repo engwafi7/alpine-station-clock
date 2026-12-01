@@ -34,7 +34,12 @@ GNU General Public License v3.0
 
 ## Support
 
-Your feedback and support are appreciated.
+If you enjoy Alpine Station Clock, consider supporting
+its continued development.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/engwafi)
+
+Your support is greatly appreciated!
 
 ## Disclaimer
 
